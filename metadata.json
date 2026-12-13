@@ -1,0 +1,8 @@
+{
+  "name": "Remix شيري تي في - Sheri TV",
+  "description": "منصة شيري تي في للبث المباشر للقنوات المسيحية العربية، محطات الراديو، الكتاب المقدس الدراسي بالصوت والصورة، العظات، وآية كل يوم — إعداد وتقديم الشماس عماد ميخائيل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

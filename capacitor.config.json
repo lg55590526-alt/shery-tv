@@ -1,0 +1,13 @@
+{
+  "appId": "com.sheritv.christianmedia",
+  "appName": "Sheri TV",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
