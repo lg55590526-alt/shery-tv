@@ -1,0 +1,18 @@
+{
+  "settings": {
+    "language": "ar",
+    "theme": "light",
+    "bibleTranslation": "arb_vdv",
+    "bibleFontSize": "md",
+    "bibleNarrator": "adel_nasohi",
+    "logoVariant": "en"
+  },
+  "customTvChannels": [],
+  "customRadioStations": [],
+  "channelStreamOverrides": {},
+  "customFilms": [],
+  "customHymns": [],
+  "favorites": [],
+  "userNotes": [],
+  "userHighlights": []
+}

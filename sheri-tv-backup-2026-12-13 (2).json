@@ -1,0 +1,67 @@
+{
+  "settings": {
+    "language": "ar",
+    "theme": "dark",
+    "bibleTranslation": "arb_vdv",
+    "bibleFontSize": "xl",
+    "bibleNarrator": "tts",
+    "logoVariant": "en"
+  },
+  "customTvChannels": [],
+  "customRadioStations": [
+    {
+      "id": "custom-1797093559219",
+      "nameAr": "راديو الكتاب المقدس",
+      "nameEn": "Radio bibel",
+      "shortCode": "راديو ",
+      "category": "custom",
+      "streamUrl": "https://streamer.radio.co/s8cabad95b/listen",
+      "countryAr": "مصر",
+      "countryEn": "مصر",
+      "bitrate": "STREAM",
+      "descriptionAr": "راديو",
+      "descriptionEn": "راديو",
+      "isCustom": true,
+      "accentHex": "#6B4C7B"
+    },
+    {
+      "id": "m3u-radio-1797093419949-0",
+      "nameAr": "قناة 1",
+      "nameEn": "قناة 1",
+      "shortCode": "قناة 1",
+      "category": "custom",
+      "streamUrl": "https://streamer.radio.co/s8cabad95b/listen",
+      "countryAr": "مستوردة",
+      "countryEn": "Imported",
+      "bitrate": "STREAM",
+      "descriptionAr": "محطة مستوردة من قائمة M3U.",
+      "descriptionEn": "Station imported from M3U playlist.",
+      "isCustom": true,
+      "accentHex": "#6B4C7B"
+    },
+    {
+      "id": "m3u-radio-1797093388972-0",
+      "nameAr": "قناة 1",
+      "nameEn": "قناة 1",
+      "shortCode": "قناة 1",
+      "category": "custom",
+      "streamUrl": "https://streamer.radio.co/s8cabad95b/listen",
+      "countryAr": "مستوردة",
+      "countryEn": "Imported",
+      "bitrate": "STREAM",
+      "descriptionAr": "محطة مستوردة من قائمة M3U.",
+      "descriptionEn": "Station imported from M3U playlist.",
+      "isCustom": true,
+      "accentHex": "#6B4C7B"
+    }
+  ],
+  "channelStreamOverrides": {},
+  "customFilms": [],
+  "customHymns": [],
+  "favorites": [
+    "koogi",
+    "m3u-radio-1797093388972-0"
+  ],
+  "userNotes": [],
+  "userHighlights": []
+}
